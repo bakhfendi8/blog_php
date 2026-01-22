@@ -47,7 +47,7 @@ VALUES ('admin', '$2y$10$WgOkaSmGWN6qJwQCcr0Tbu9sVFO1Ty2NSqmRPDdaENsLFWv7toNtu')
 ```
 #### 1.1 Database Setup (Alternative)
 
-Import blog.sql file into your PHPmyAdmin or any SQL software.
+Import `blog.sql` file into your PHPmyAdmin or any SQL software.
 
 
 ### 2. Configuration
